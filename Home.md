@@ -59,3 +59,5 @@ The final purpose of this project is the comparison of the 2 stacks, when applie
 <!------------------------------------------------------>
 
 Learn more about [[How It Works]] and [[How To Use]].
+
+<!------------------------------------------------------>

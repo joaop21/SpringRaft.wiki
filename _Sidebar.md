@@ -2,5 +2,6 @@
 * [Getting Started]()
 * [How it Works](https://github.com/joaop21/SpringRaft/wiki/How-it-Works)
 * [How to Use](https://github.com/joaop21/SpringRaft/wiki/How-To-Use)
+* [Deployment](https://github.com/joaop21/SpringRaft/wiki/Deployment)
 * [Metrics]()
 * [Testing Examples]()

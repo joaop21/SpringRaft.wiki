@@ -24,7 +24,7 @@ Some properties are proposed for the algorithm, such that the timeout for an ele
 
 To test locally, you can use a text editor that can edit executable configurations, such as IntelliJ.
 
-Another simple way to test this configuration is to open 4 different terminals and put a different command in each one. For this specific case, the commands to be executed are:
+Another simple way to test this configuration is to open 4 different terminals and put a different command in each one. For this specific case, you need to be in the `servlet/` folder and the commands to be executed are:
 
 * Terminal 1:
 ```bash

@@ -24,20 +24,25 @@ Some properties are proposed for the algorithm, such that the timeout for an ele
 
 To test locally, you can use a text editor that can edit executable configurations, such as IntelliJ.
 
-Another simple way to test this configuration is to open 4 different terminals and put a different command in each one. For this specific case, the commands to be executed are: (one command per terminal)
+Another simple way to test this configuration is to open 4 different terminals and put a different command in each one. For this specific case, the commands to be executed are:
 
-* ```bash
+* Terminal 1:
+```bash
 mvn spring-boot:run -Dspring-boot.run.arguments="--server.address=localhost --server.port=8001 --raft.hostname=localhost:8001 --raft.cluster=localhost:8002,localhost:8003,localhost:8004 --raft.election-timeout-min=2000 --raft.election-timeout-max=3000 --raft.heartbeat=1000"
 ```
-* ```bash
+
+* Terminal 2:
+```bash
 mvn spring-boot:run -Dspring-boot.run.arguments="--server.address=localhost --server.port=8002 --raft.hostname=localhost:8002 --raft.cluster=localhost:8001,localhost:8003,localhost:8004 --raft.election-timeout-min=2000 --raft.election-timeout-max=3000 --raft.heartbeat=1000"
 ```
 
-* ```bash
+* Terminal 3:
+```bash
 mvn spring-boot:run -Dspring-boot.run.arguments="--server.address=localhost --server.port=8003 --raft.hostname=localhost:8003 --raft.cluster=localhost:8001,localhost:8002,localhost:8004 --raft.election-timeout-min=2000 --raft.election-timeout-max=3000 --raft.heartbeat=1000"
 ```
 
-* ```bash
+* Terminal 4:
+```bash
 mvn spring-boot:run -Dspring-boot.run.arguments="--server.address=localhost --server.port=8004 --raft.hostname=localhost:8004 --raft.cluster=localhost:8002,localhost:8003,localhost:8001 --raft.election-timeout-min=2000 --raft.election-timeout-max=3000 --raft.heartbeat=1000"
 ```
 

@@ -21,7 +21,13 @@ For the algorithm to be useful, it needs to receive requests from the client, in
 
 ### Independent Server
 
-```JSON
+When the algorithm is running on a separate server, a request from a client (the client is the application) can be made to the algorithm as an HTTP request to any of the servers in the cluster and not specifically to the leader. If a non-leader server receives a request from the client, it will redirect the request to the leader, returning a 307 code (Temporary Redirect).
+
+```http
+POST /raft/request HTTP/1.1
+Host: localhost:8002
+Content-Type: application/json
+
 "Some random command to apply!"
 ```
 

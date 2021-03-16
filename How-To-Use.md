@@ -17,7 +17,7 @@
 
 ### Client Requests
 
-For the algorithm to be useful, it needs to receive requests from the client, insert them as entries in its registry, replicate that entries, apply them to its state machine, and finally respond properly to the client. This can be done in two ways since there is the possibility of the algorithm being integrated into a program, or running independently on a separate server.
+For the algorithm to be useful, it needs to receive requests from the client, insert them as entries in its log, replicate that entries, apply them to its state machine, and finally respond properly to the client. This can be done in two ways since there is the possibility of the algorithm being integrated into a program, or running independently on a separate server.
 
 ### Independent Server
 

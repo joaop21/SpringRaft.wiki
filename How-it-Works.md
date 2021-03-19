@@ -20,15 +20,17 @@ _(Click for larger view)_ </a>
 
 **THIS MODEL IS NOT FINISHED YET**
 
-The model can be divided into 4 distinct parts for better understanding:
+The model can be divided into 5 distinct parts for better understanding:
 
 1. Consensus Module: These are the classes represented in yellow, which have the function of managing the state of the algorithm, transitioning states if necessary, responding to requests from clients or other servers in the cluster, and also invoking requests to those servers. Besides that, it also manages the persisted state in the database.
 
-2. Persistent state: These are the classes represented in bourbon, which define the access layer to persistent data that the algorithm needs to query, update and delete.
+1. Persistent state: These are the classes represented in bourbon, which define the access layer to persistent data that the algorithm needs to query, update and delete.
 
-3. Communication: These are the classes represented in shades of green. These classes can be further divided into 3 parts, which are respectively, inbound communication, outbound communication, and the messages to be passed between servers. Inbound communication defines and manages the reception of data coming from other servers and delivers them properly to the consensus module. Outbound communication is responsible for managing the sending of messages to other servers, depending on the chosen strategy. Finally, the types of messages to be exchanged between servers define the content of each communication.
+1. Communication: These are the classes represented in shades of green. These classes can be further divided into 3 parts, which are respectively, inbound communication, outbound communication, and the messages to be passed between servers. Inbound communication defines and manages the reception of data coming from other servers and delivers them properly to the consensus module. Outbound communication is responsible for managing the sending of messages to other servers, depending on the chosen strategy. Finally, the types of messages to be exchanged between servers define the content of each communication.
 
-4. Workers: These are the classes represented in blue that have different functions (i.e. they can be timers, they can be communication managers, etc), but they are the entities that ensure the good functioning of the algorithm. They are the "living" entities that execute functions.
+1. State Machine: These are the classes represented in salmon red, which have the function of notifying the objects responsible for applying the commands of the committed log entries to the state machine, when a new entry is committed. They also have the function of applying those same commands to the state machine depending on the strategy to be used.
+
+1. Workers: These are the classes represented in blue that have different functions (i.e. they can be timers, they can be communication managers, etc), but they are the entities that ensure the good functioning of the algorithm. They are the "living" entities that execute functions.
 
 This model was built taking into account some design patterns (i.e. State, Strategy and Observer), with the goal of making the solution as modular and generic as possible, decoupling some classes and behavior.
 

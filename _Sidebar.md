@@ -4,4 +4,4 @@
 * [How to Use](https://github.com/joaop21/SpringRaft/wiki/How-To-Use)
 * [Deployment](https://github.com/joaop21/SpringRaft/wiki/Deployment)
 * [Metrics]()
-* [Testing Examples]()
+* [Test Examples](https://github.com/joaop21/SpringRaft/wiki/Test-Examples)

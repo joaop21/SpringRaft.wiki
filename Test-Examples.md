@@ -24,7 +24,7 @@ The deployment of this test example is well described [here](https://github.com/
 
 <a name="FTDC-Independent" />
 
-## Independent Configuration
+### Independent Configuration
 
 <a href="images/FTDC-Independent.png">[[images/FTDC-Independent.png]]
 _(Click for larger view)_ </a>
@@ -49,6 +49,6 @@ The figure above represents the whole process from the invocation of a request b
 
 <a name="FTDC-Embedded" />
 
-## Embedded Configuration
+### Embedded Configuration
 
 <!------------------------------------------------------>

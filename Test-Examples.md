@@ -51,4 +51,13 @@ The figure above represents the whole process from the invocation of a request b
 
 ### Embedded Configuration
 
+<a href="images/FTDC-Embedded.png">[[images/FTDC-Embedded.png]]
+_(Click for larger view)_ </a>
+
+By joining the Raft algorithm with the application, on the same application server, it will be necessary to deploy the exact number of servers that are intended to be operational.
+
+The Raft algorithm serves as an internal proxy for the application because it intercepts all client requests, changes them, replicate them and only then invoke them on the application.
+
+In this case, communication latency is reduced since both the algorithm and the application are on the same server.
+
 <!------------------------------------------------------>

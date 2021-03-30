@@ -52,7 +52,7 @@ The Raft algorithm serves as an internal proxy for the application because it in
 
 In this case, communication latency is reduced since both the algorithm and the application are on the same server.
 
-In this case, you need to pay attention to the application stack to be used, i.e., if you want to use Spring MVC then you need to embed the **[Servlet version](https://github.com/joaop21/SpringRaft/packages/699480)** of SpringRaft. If you want to use Spring Reactive, then you need to embed the **[Reactive version]()** of SpringRaft. If it is not intended to use Spring at all, then the best solution is to adopt the Independent Configuration.
+In this case, you need to pay attention to the application stack to be used, i.e., if you want to use Spring MVC then you need to embed the **[Servlet Package](https://github.com/joaop21/SpringRaft/packages/699480)** of SpringRaft. If you want to use Spring Reactive, then you need to embed the **[Reactive Package]()** of SpringRaft. If it is not intended to use Spring at all, then the best solution is to adopt the Independent Configuration.
 
 <!------------------------------------------------------>
 

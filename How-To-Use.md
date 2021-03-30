@@ -15,6 +15,8 @@ You can configure SpringRaft in different ways, using the different versions tha
 
 To deploy the different configurations, visit this [page](https://github.com/joaop21/SpringRaft/wiki/Deployment).
 
+<a name="ChooseConfiguration-Independent">
+
 ### Independent Configuration
 
 <a href="images/Independent-Configuration.png">[[images/Independent-Configuration.png]]
@@ -37,6 +39,8 @@ The figure above represents the whole process from the invocation of a request b
 1. The application server delivers the response to the request to the corresponding Raft node.
 1. Finally, the leader delivers the response from the server to the client.
 
+<a name="ChooseConfiguration-Embedded">
+
 ### Embedded Configuration
 
 <a href="images/Embedded-Configuration.png">[[images/Embedded-Configuration.png]]
@@ -48,7 +52,7 @@ The Raft algorithm serves as an internal proxy for the application because it in
 
 In this case, communication latency is reduced since both the algorithm and the application are on the same server.
 
-In this case, you need to pay attention to the application stack to be used, i.e., if you want to use Spring MVC then you need to embed the **[Servlet version](https://github.com/joaop21/SpringRaft/packages/699480)** of SpringRaft. If you want to use Spring Reactive, then you need to embed the **[Reactive version]()** of SpringRaft.
+In this case, you need to pay attention to the application stack to be used, i.e., if you want to use Spring MVC then you need to embed the **[Servlet version](https://github.com/joaop21/SpringRaft/packages/699480)** of SpringRaft. If you want to use Spring Reactive, then you need to embed the **[Reactive version]()** of SpringRaft. If it is not intended to use Spring at all, then the best solution is to adopt the Independent Configuration.
 
 <!------------------------------------------------------>
 

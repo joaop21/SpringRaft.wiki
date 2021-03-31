@@ -18,8 +18,6 @@ Since the project consists of building two practical implementations and the tec
 <a href="images/PIM.png">[[images/PIM.png]]
 _(Click for larger view)_ </a>
 
-**THIS MODEL IS NOT FINISHED YET**
-
 The model can be divided into 5 distinct parts for better understanding:
 
 1. Consensus Module: These are the classes represented in yellow, which have the function of managing the state of the algorithm, transitioning states if necessary, responding to requests from clients or other servers in the cluster, and also invoking requests to those servers. Besides that, it also manages the persisted state in the database.
@@ -56,8 +54,6 @@ In the servlet architecture, there is the possibility to manage threads through 
 
 <a href="images/Servlet-ThreadModel.png">[[images/Servlet-ThreadModel.png]]
 _(Click for larger view)_ </a>
-
-**THIS MODEL IS NOT FINISHED YET**
 
 The implemented solution is represented in the figure above, where the rounded blue rectangles represent the existing threads at each moment in the application, which in turn are managed by the Thread Pools represented by the orange rectangles. The Spring Threads and the MainPool are the only instances of the model that are managed directly by the framework.
 
